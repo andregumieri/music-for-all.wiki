@@ -1,0 +1,1 @@
+1. It must be easy. For that, I'm limiting up to 8 collections (artists on the left) and up to 9 albums per collection. Although it seems odd to impose this kind of limits, even scrolling the interface may be hard for someone not familiar with touch screen. This way we can make the interface as simple as possible. 
