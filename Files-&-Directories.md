@@ -1,0 +1,5 @@
+- /
+  - index.html - the listen webapp file
+  - webapp/ - Holds the assets for the webapp
+  - create/ -  Vue application for the generator interface
+  - api/ - the source code of the api
